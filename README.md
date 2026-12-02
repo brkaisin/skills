@@ -1,6 +1,6 @@
 # Agent skills
 
-**Skills that give your coding agent new jobs**: printing tasting sheets for a wine evening, or finding out why your disk is full and cleaning it safely.
+**Skills that give your coding agent new jobs**: printing tasting sheets for a wine or whisky evening, or finding out why your disk is full and cleaning it safely.
 
 They work with **Claude Code, Codex, GitHub Copilot, Pi, Cursor, Gemini CLI** and [75+ other agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Each skill is a short Markdown file you can read in a few minutes. Installing one runs no code from this repo.
 
@@ -22,6 +22,20 @@ Give your agent a list of wines. It researches each one (producer sheets, critic
 
 [More about wine-tasting-sheets →](wine/)
 
+### whisky-tasting-sheets: the same booklet, for a whisky evening
+
+The same idea for whisky. Give your agent your bottles. It researches each distillery and bottling and gives you a PDF with one page per dram, in tasting order from the lightest to the peatiest.
+
+![A whisky tasting sheet: Lagavulin 16 with a map of Scotland on the left; story, how it's made, tasting notes, a 1–5 profile and pairings on the right](docs/whisky-tasting-sheet.jpg)
+
+- **Made for whisky:** malt and peat, stills and casks, tasting notes with and without water, a profile (peat, fruit, sweetness, spice, maritime) and pairings.
+- **Maps that make sense:** Scottish distilleries get a map of Scotland, not of the whole UK, and Northern Irish ones a map of Ireland.
+- **Same options as the wine skill:** any language, a colour version tinted by style (light, fruity, sherry, coastal, peated), and an ink-saving print version.
+
+> *"Make tasting sheets for my whiskies: Springbank 10, Talisker 10, Lagavulin 16."*
+
+[More about whisky-tasting-sheets →](whisky/)
+
 ### disk-doctor: "my disk is full", fixed without the fear
 
 On macOS or Linux, it works out what is actually using your space. It lists what's safe to delete, and nothing is deleted until you've picked from that list.
@@ -42,12 +56,13 @@ diagnose → audit (read-only) → YOU CHOOSE → clean only your selection → 
 
 ## Install
 
-Each skill can be installed on its own (`disk`, `wine`). Use **one** method per agent; installing both ways gives you every skill twice.
+Each skill can be installed on its own (`disk`, `wine`, `whisky`). Use **one** method per agent; installing both ways gives you every skill twice.
 
 **Claude Code**: updates itself.
 ```
 /plugin marketplace add brkaisin/skills
 /plugin install wine@brkaisin
+/plugin install whisky@brkaisin
 /plugin install disk@brkaisin
 ```
 
@@ -83,7 +98,7 @@ Run `npx skills use brkaisin/skills@disk-doctor` to print the skill as a prompt 
 - **Nothing runs when you install.** Your agent's plugin system or `npx skills` only copies files, and you can read every one first.
 - **Read-only until you decide.** A skill that can delete or change things analyses first and waits for your explicit choice. If it runs on a schedule, it never deletes anything.
 - **Small and readable.** Each `SKILL.md` stays under about 150 lines of plain instructions. Longer details live in reference files the agent only opens when it needs them.
-- **Few requirements.** The helper scripts use standard tools: plain bash, and Python's standard library. The wine skill also needs a browser (Chrome, Edge…) to make the PDF.
+- **Few requirements.** The helper scripts use standard tools: plain bash, and Python's standard library. The wine and whisky skills also need a browser (Chrome, Edge…) to make the PDF.
 
 ## Contributing
 

@@ -1,0 +1,239 @@
+{
+  "lang": "fr",
+  "theme": "color",
+  "title": "Dégustation – 4 single malts écossais",
+  "whiskies": [
+    {
+      "style": "light",
+      "type_label": "Cireux · Fruité",
+      "name": "Clynelish 14 ans",
+      "distillery": "Clynelish (Diageo)",
+      "origin": "Highlands du Nord · Écosse · 46 %",
+      "hook": "Sa texture cireuse, unique en Écosse, vient d’un dépôt huileux que la distillerie laisse volontairement dans ses cuves.",
+      "story": [
+        "La première distillerie est fondée en 1819 à Brora par le marquis de Stafford, futur duc de Sutherland. En 1967-1968, une distillerie neuve est construite juste à côté. L’ancienne, rebaptisée Brora, ferme en 1983, puis rouvre en 2021.",
+        "La distillerie moderne compte six alambics, dessinés sur le modèle des anciens. Elle puise son eau dans le Clynemilton Burn. L’essentiel de sa production part dans les blends, surtout chez Johnnie Walker."
+      ],
+      "technique": [
+        { "label": "Eau", "text": "Le Clynemilton Burn, un ruisseau qui traverse des terres où l’on a trouvé de l’or au XIXe siècle." },
+        { "label": "Malt", "text": "Orge non tourbée." },
+        { "label": "Distillation", "text": "Double, dans six alambics : trois de chauffe, trois de repasse." },
+        { "label": "La cire", "text": "Un dépôt huileux reste volontairement dans les cuves de la distillerie : c’est lui qui donne la texture cireuse." },
+        { "label": "Fûts", "text": "14 ans, surtout en fûts américains de remplissage (ex-bourbon)." }
+      ],
+      "tasting": {
+        "eye": "Or pâle, brillant.",
+        "nose": "Cire d’abeille, miel, zeste d’orange, pomme verte, une touche de bord de mer.",
+        "palate": "Huileuse et cireuse : miel, agrumes, poivre doux, une pointe de sel.",
+        "finish": "Moyenne à longue, assez sèche, sur la cire et le poivre.",
+        "water": "Quelques gouttes font ressortir le miel et les fruits."
+      },
+      "profile": [
+        { "label": "Tourbe", "value": 1 },
+        { "label": "Fruit", "value": 4 },
+        { "label": "Douceur", "value": 3 },
+        { "label": "Épices", "value": 3 },
+        { "label": "Iode", "value": 2 }
+      ],
+      "did_you_know": "Au début des années 1970, l’ancienne distillerie, devenue Brora, a produit un whisky très tourbé pour compenser le manque de malts d’Islay.",
+      "pairings": [
+        { "kind": "La mer", "dish": "Huîtres", "note": "le sel du whisky répond à l’iode" },
+        { "kind": "Fromage", "dish": "Comté 18 mois", "note": "ou un vieux gouda" },
+        { "kind": "Dessert", "dish": "Tarte Tatin", "note": "le miel et la pomme se répondent" }
+      ],
+      "avoid": "les plats très fumés, qui couvrent sa finesse.",
+      "facts": [
+        { "label": "Âge", "value": "14 ans" },
+        { "label": "Degré", "value": "46 %" },
+        { "label": "Fûts", "value": "Surtout ex-bourbon" },
+        { "label": "Tourbe", "value": "Aucune" },
+        { "label": "Alambics", "value": "6 (3 + 3)" },
+        { "label": "Prix", "value": "50–60 € (BE, estimation)" }
+      ],
+      "map": {
+        "country_iso3": "GBR",
+        "country_label": "Écosse",
+        "place": "Brora, Sutherland",
+        "lat": 58.030,
+        "lon": -3.870,
+        "caption": "La distillerie, à la sortie de Brora, sur la côte est des Highlands.",
+        "ref": { "name": "Édimbourg", "lat": 55.953, "lon": -3.188 }
+      },
+      "sources": "Wikipédia (Clynelish, Brora) · Undiscovered Scotland · Difford’s Guide · The Whiskey Wash"
+    },
+    {
+      "style": "fruity",
+      "type_label": "Fruité · Mi-tourbé",
+      "name": "Springbank 10 ans",
+      "distillery": "Springbank (J. & A. Mitchell)",
+      "origin": "Campbeltown · Écosse · 46 %",
+      "hook": "La seule distillerie d’Écosse à tout faire sur place, du maltage de l’orge à la mise en bouteille. Et elle distille « deux fois et demie ».",
+      "story": [
+        "Au XIXe siècle, Campbeltown, au bout de la péninsule de Kintyre, comptait une trentaine de distilleries et se disait capitale mondiale du whisky. Il en reste trois : Springbank, Glen Scotia et Glengyle.",
+        "Springbank obtient sa licence en 1828 et appartient à la famille Mitchell depuis les années 1830. Le président actuel en est la cinquième génération. La maison produit aussi Hazelburn, non tourbé, et Longrow, très tourbé."
+      ],
+      "technique": [
+        { "label": "Maltage", "text": "Toute l’orge est maltée sur place, sur des aires de maltage traditionnelles, puis séchée en partie à la tourbe." },
+        { "label": "Distillation", "text": "« 2,5 fois » : trois alambics. Une partie du distillat passe deux fois, une autre trois fois." },
+        { "label": "Alambic", "text": "L’alambic de chauffe est chauffé à feu direct, devenu rare en Écosse." },
+        { "label": "Fûts", "text": "Environ 60 % ex-bourbon et 40 % ex-sherry." },
+        { "label": "Bouteille", "text": "Mise en bouteille sur place, à 46 %, sans filtration à froid ni colorant." }
+      ],
+      "tasting": {
+        "eye": "Or pâle.",
+        "nose": "Poire, malt, vanille, embruns, une fumée légère ; un côté huileux, presque terreux.",
+        "palate": "Huileuse et salée : agrumes, malt, noix, épices douces, tourbe discrète.",
+        "finish": "Longue et légèrement salée, sur la fumée douce et le malt.",
+        "water": "Plus fruité et plus doux ; la fumée recule."
+      },
+      "profile": [
+        { "label": "Tourbe", "value": 2 },
+        { "label": "Fruit", "value": 4 },
+        { "label": "Douceur", "value": 3 },
+        { "label": "Épices", "value": 3 },
+        { "label": "Iode", "value": 3 }
+      ],
+      "did_you_know": "Campbeltown reste l’une des cinq régions protégées du scotch, avec seulement trois distilleries en activité.",
+      "pairings": [
+        { "kind": "Fromage", "dish": "Cheddar affiné", "note": "le gras du fromage répond à l’huile" },
+        { "kind": "Fumé", "dish": "Saumon fumé", "note": "sur pain de seigle beurré" },
+        { "kind": "Dessert", "dish": "Tarte aux poires", "note": "ou des noix caramélisées" }
+      ],
+      "avoid": "les desserts très sucrés, qui écrasent la note salée.",
+      "facts": [
+        { "label": "Âge", "value": "10 ans" },
+        { "label": "Degré", "value": "46 %" },
+        { "label": "Fûts", "value": "~60 % bourbon, ~40 % sherry" },
+        { "label": "Tourbe", "value": "Légère à moyenne" },
+        { "label": "Bouteille", "value": "Non filtré, sans colorant" },
+        { "label": "Prix", "value": "65–75 € (BE, estimation)" }
+      ],
+      "map": {
+        "country_iso3": "GBR",
+        "country_label": "Écosse",
+        "place": "Campbeltown",
+        "lat": 55.425,
+        "lon": -5.608,
+        "caption": "La distillerie, dans la ville de Campbeltown, au bout de la péninsule de Kintyre.",
+        "ref": { "name": "Édimbourg", "lat": 55.953, "lon": -3.188 }
+      },
+      "sources": "Springbank · The Whisky Exchange · Whisky for Everyone · Wikipédia (Springbank, Campbeltown)"
+    },
+    {
+      "style": "coastal",
+      "type_label": "Maritime · Poivré",
+      "name": "Talisker 10 ans",
+      "distillery": "Talisker (Diageo)",
+      "origin": "Île de Skye · Écosse · 45,8 %",
+      "hook": "En 1880, Robert Louis Stevenson rangeait Talisker parmi « les rois des boissons », aux côtés de l’Islay et du Glenlivet.",
+      "story": [
+        "Talisker est fondée en 1830 à Carbost, au bord du Loch Harport, par les frères Hugh et Kenneth MacAskill. Le site est reconstruit après un incendie en 1960. Elle est restée la seule distillerie de Skye jusqu’en 2017.",
+        "En 1988, Diageo la place dans ses « Classic Malts », avec Lagavulin, Oban, Dalwhinnie, Cragganmore et Glenkinchie. Son style poivré et salin est l’un des plus reconnaissables d’Écosse."
+      ],
+      "technique": [
+        { "label": "Malt", "text": "Orge tourbée, autour de 20 ppm (estimation)." },
+        { "label": "Alambics", "text": "Cinq : deux de chauffe, trois de repasse." },
+        { "label": "Tuyau en U", "text": "Sur les alambics de chauffe, un tuyau en U renvoie les vapeurs lourdes dans l’alambic." },
+        { "label": "Serpentins", "text": "Les vapeurs se condensent dans des serpentins plongés dans des cuves d’eau froide : un distillat plus lourd." },
+        { "label": "Fûts", "text": "Surtout chêne américain de remplissage (ex-bourbon)." }
+      ],
+      "tasting": {
+        "eye": "Or ambré.",
+        "nose": "Feu de bois, embruns, poivre noir, agrumes, une touche de miel.",
+        "palate": "Poivre noir, sel marin, fumée douce, fruits séchés ; corps moyen et chaud.",
+        "finish": "Longue et poivrée : le poivre chauffe la langue.",
+        "water": "Plus doux et plus sucré ; la mer et les fruits passent devant."
+      },
+      "profile": [
+        { "label": "Tourbe", "value": 3 },
+        { "label": "Fruit", "value": 2 },
+        { "label": "Douceur", "value": 2 },
+        { "label": "Épices", "value": 5 },
+        { "label": "Iode", "value": 4 }
+      ],
+      "did_you_know": "Avec le tuyau en U, une partie des vapeurs retombe dans l’alambic : les anciens disaient que Talisker était distillé « deux fois et demie ».",
+      "pairings": [
+        { "kind": "La mer", "dish": "Huîtres", "note": "nature, avec un trait de citron" },
+        { "kind": "Poisson", "dish": "Saumon grillé", "note": "ou des moules au four" },
+        { "kind": "Dessert", "dish": "Chocolat noir", "note": "70 % et une pincée de fleur de sel" }
+      ],
+      "avoid": "les plats délicats et les fromages frais, couverts par le poivre.",
+      "facts": [
+        { "label": "Âge", "value": "10 ans" },
+        { "label": "Degré", "value": "45,8 %" },
+        { "label": "Fûts", "value": "Chêne américain" },
+        { "label": "Tourbe", "value": "Moyenne (~20 ppm)" },
+        { "label": "Alambics", "value": "5 (2 + 3)" },
+        { "label": "Prix", "value": "42–50 € (BE, estimation)" }
+      ],
+      "map": {
+        "country_iso3": "GBR",
+        "country_label": "Écosse",
+        "place": "Carbost, Skye",
+        "lat": 57.303,
+        "lon": -6.357,
+        "caption": "La distillerie, au bord du Loch Harport, sur la côte ouest de l’île de Skye.",
+        "ref": { "name": "Édimbourg", "lat": 55.953, "lon": -3.188 }
+      },
+      "sources": "malts.com (Diageo) · Difford’s Guide · Canmore · Undiscovered Scotland · Wikipédia (Talisker)"
+    },
+    {
+      "style": "peated",
+      "type_label": "Tourbé · Islay",
+      "name": "Lagavulin 16 ans",
+      "distillery": "Lagavulin (Diageo)",
+      "origin": "Islay · Écosse · 43 %",
+      "hook": "Une des distillations les plus lentes d’Islay : environ cinq heures pour la première, plus de neuf pour la seconde. D’où sa rondeur sous la fumée.",
+      "story": [
+        "Fondée officiellement en 1816 par John Johnston, sur la côte sud d’Islay, près des ruines du château de Dunyvaig. Son nom vient du gaélique « Lag a’ Mhuilinn », le creux du moulin.",
+        "Au tournant du XXe siècle, son propriétaire Peter Mackie en fait le cœur de son blend White Horse. Le 16 ans, l’un des « Classic Malts » de 1988, est devenu la référence du style tourbé d’Islay."
+      ],
+      "technique": [
+        { "label": "Malt", "text": "Orge fortement tourbée, autour de 35 ppm (estimation)." },
+        { "label": "Fermentation", "text": "Environ 55 heures, dans des cuves en bois." },
+        { "label": "Alambics", "text": "Quatre, en forme de poire. Ceux de repasse sont plus grands que ceux de chauffe, ce qui est rare." },
+        { "label": "Lenteur", "text": "Environ 5 h pour la première distillation, plus de 9 h pour la seconde : plus de contact avec le cuivre." },
+        { "label": "Fûts", "text": "Surtout ex-bourbon de remplissage ; une part de sherry selon plusieurs sources." }
+      ],
+      "tasting": {
+        "eye": "Ambre profond.",
+        "nose": "Tourbe puissante, fumée de bois, iode, algues, puis fruits secs, xérès et vanille.",
+        "palate": "Riche et ronde : fumée, caramel, fruits secs, chêne, une pointe de sel.",
+        "finish": "Très longue, fumée et sèche, sur la réglisse, le café et les fruits secs.",
+        "water": "La fumée s’assouplit ; la douceur et les fruits secs ressortent."
+      },
+      "profile": [
+        { "label": "Tourbe", "value": 5 },
+        { "label": "Fruit", "value": 2 },
+        { "label": "Douceur", "value": 3 },
+        { "label": "Épices", "value": 3 },
+        { "label": "Iode", "value": 4 }
+      ],
+      "did_you_know": "Les alambics de repasse de Lagavulin sont plus grands que ceux de chauffe : c’est l’inverse dans la plupart des distilleries.",
+      "pairings": [
+        { "kind": "Fromage", "dish": "Roquefort", "note": "le sel et le persillé tiennent tête à la tourbe" },
+        { "kind": "Fumé", "dish": "Poitrine de porc fumée", "note": "ou un magret fumé" },
+        { "kind": "Après le repas", "dish": "Chocolat noir", "note": "ou un cigare, pour les amateurs" }
+      ],
+      "avoid": "les poissons délicats et les desserts fruités, écrasés par la tourbe.",
+      "facts": [
+        { "label": "Âge", "value": "16 ans" },
+        { "label": "Degré", "value": "43 %" },
+        { "label": "Fûts", "value": "Ex-bourbon, part de sherry" },
+        { "label": "Tourbe", "value": "Forte (~35 ppm)" },
+        { "label": "Alambics", "value": "4, en forme de poire" },
+        { "label": "Prix", "value": "70–85 € (BE, estimation)" }
+      ],
+      "map": {
+        "country_iso3": "GBR",
+        "country_label": "Écosse",
+        "place": "Lagavulin, Islay",
+        "lat": 55.636,
+        "lon": -6.126,
+        "caption": "La distillerie, sur la baie de Lagavulin, côte sud de l’île d’Islay.",
+        "ref": { "name": "Édimbourg", "lat": 55.953, "lon": -3.188 }
+      },
+      "sources": "Wikipédia (Lagavulin) · Difford’s Guide · Islay Info · Undiscovered Scotland · The Whisky Exchange"
+    }
+  ]
+}

@@ -165,6 +165,7 @@ def map_svg(geo, m, pal, lang):
         o.append(f'<path d="{path(polys)}" fill="{pal["other"]}" stroke="{pal["sea"]}" stroke-width="2"/>')
     o.append(f'<path d="{path(geo[code])}" fill="{pal["land"]}" stroke="{pal["stroke"]}" stroke-width="3" stroke-linejoin="round"/>')
     ref = m.get("ref")
+    rx = ry = None
     if ref:
         rx, ry = P(ref["lon"], ref["lat"])
         o.append(f'<circle cx="{rx:.1f}" cy="{ry:.1f}" r="9" fill="{pal["soft"]}" opacity="0.85"/>')
@@ -175,7 +176,11 @@ def map_svg(geo, m, pal, lang):
     o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="{pal["dot"]}"/>')
     left = x > W * 0.58
     tx, anchor = (x - 52, "end") if left else (x + 52, "start")
-    ty = y - 34 if y > H * 0.22 else y + 64
+    above, below = y - 34, y + 64
+    ty = above if y > H * 0.22 else below
+    if ry is not None and abs(ty - 12 - ry) < 60 and ((rx > x) != left):
+        # the reference city sits on the label's line, on the same side: move the label to the other side of the dot
+        ty = below if ty == above and below < H - 16 else above
     o.append(f'<text x="{tx:.1f}" y="{ty:.1f}" text-anchor="{anchor}" font-size="44" font-weight="700" fill="{pal["dot"]}" '
              f'font-family="DM Sans, Arial, sans-serif" paint-order="stroke" stroke="{pal["sea"]}" stroke-width="10">{esc(m["place"], lang)}</text>')
     if m.get("country_label"):

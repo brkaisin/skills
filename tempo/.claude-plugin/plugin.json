@@ -1,0 +1,8 @@
+{
+  "name": "tempo",
+  "version": "1.0.0",
+  "description": "Log, list, move and fix your time in Tempo (Jira Cloud) from your agent.",
+  "author": { "name": "brkaisin", "url": "https://github.com/brkaisin" },
+  "repository": "https://github.com/brkaisin/skills",
+  "skills": ["./tempo-timesheet"]
+}

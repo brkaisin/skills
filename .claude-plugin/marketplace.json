@@ -26,6 +26,13 @@
       "description": "Printable whisky tasting sheets (PDF) with maps, in any language (whisky-tasting-sheets).",
       "category": "lifestyle",
       "keywords": ["whisky", "whiskey", "tasting", "pdf"]
+    },
+    {
+      "name": "tempo",
+      "source": "./tempo",
+      "description": "Log, list, move and fix your time in Tempo, on Jira tickets (tempo-timesheet).",
+      "category": "productivity",
+      "keywords": ["tempo", "jira", "timesheet", "worklog"]
     }
   ]
 }
